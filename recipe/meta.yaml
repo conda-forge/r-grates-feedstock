@@ -1,4 +1,4 @@
-{% set version = "1.8.2" %}
+{% set version = "1.8.3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/grates_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/grates/grates_{{ version }}.tar.gz
-  sha256: bf0bf59f899aee4cd5e6f88657167d0817ea9efb12d3927307096c0503f039aa
+  sha256: ea4ddc7f552cbf5c0079805486d1b2a716ff2aa1ad4db8527614b5714e0ae5b9
 
 build:
   number: 0
