@@ -3,7 +3,7 @@
 
 package:
   name: r-grates
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ea4ddc7f552cbf5c0079805486d1b2a716ff2aa1ad4db8527614b5714e0ae5b9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
